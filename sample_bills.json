@@ -1,0 +1,53 @@
+[
+  {
+    "bill_id": 1,
+    "type": "Dine-in",
+    "items": [
+      {"name": "Pizza", "qty": 2, "price": 200},
+      {"name": "Coke", "qty": 1, "price": 50},
+      {"name": "Burger", "qty": 1, "price": 120}
+    ],
+    "gst": 0.05,
+    "discount": 0,
+    "payment_mode": "Cash"
+  },
+  {
+    "bill_id": 2,
+    "type": "Takeaway",
+    "items": [
+      {"name": "Coffee", "qty": 1, "price": 80}
+    ],
+    "gst": 0.05,
+    "discount": 0,
+    "payment_mode": "UPI"
+  },
+  {
+    "bill_id": 3,
+    "type": "Dine-in",
+    "items": [
+      {"name": "Thali", "qty": 1, "price": 150},
+      {"name": "Ice Cream", "qty": 1, "price": 60}
+    ],
+    "gst": 0.05,
+    "discount": 0.10,
+    "payment_mode": "Cash"
+  },
+  {
+    "bill_id": 4,
+    "type": "Takeaway",
+    "items": [
+      {"name": "Sandwich", "qty": 2, "price": 100}
+    ],
+    "gst": 0.05,
+    "discount": 0,
+    "payment_mode": "UPI"
+  },
+  {
+    "bill_id": 5,
+    "type": "Dine-in",
+    "items": [],
+    "gst": 0.05,
+    "discount": 0,
+    "payment_mode": "Cash"
+  }
+]
