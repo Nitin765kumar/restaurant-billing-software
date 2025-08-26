@@ -1,4 +1,4 @@
-1. #  Restaurant Billing System
+#  Restaurant Billing System
 
 A desktop-based Restaurant Billing Application built with **Python**, featuring a clean **Tkinter UI**, **SQLite** backend, and powerful billing capabilities.
 
@@ -56,3 +56,4 @@ restaurant-billing-software/
 | **main\_ui.py**       | User interface controls, cart & billing logic  |
 | **export\_utils.py**  | Manages bill-to-PDF exports                    |
 | **sales\_report.csv** | Sales log (auto-generated from billing events) |
+
